@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "ov_gateway": {
+      "command": "node",
+      "args": [
+        "D:/workspace/openviking-local-tools/server.mjs",
+        "mcp"
+      ]
+    }
+  }
+}

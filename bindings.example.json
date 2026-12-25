@@ -1,0 +1,8 @@
+{
+  "workspaces": {
+    "D:/workspace/openviking-local-tools": "openviking/shared/local/v1"
+  },
+  "topics": {
+    "OpenViking": "openviking/shared/local/v1"
+  }
+}
